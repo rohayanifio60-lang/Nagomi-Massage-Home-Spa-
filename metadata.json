@@ -1,0 +1,6 @@
+{
+  "name": "Nagomi Massage Home Spa",
+  "description": "Layanan panggilan massage & home spa premium 24 jam di seluruh wilayah Jakarta. Gratis biaya transportasi, bebas pilih foto terapis profesional, pemesanan langsung via WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
